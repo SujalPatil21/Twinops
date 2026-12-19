@@ -4,8 +4,11 @@
 
 TwinOps combines an interactive data centre model with synthetic telemetry, anomaly detection, dependency analysis and incident management. Built with the MERN stack for the Frigga Cloud Software Developer Internship technical assessment.
 
-![TwinOps landing page](docs/screenshots/01-landing-hero.png)
+[![TwinOps landing page](docs/screenshots/01-landing-hero.png)](https://drive.google.com/file/d/1rdvXWmjJM2jFySxehav39RWqthPOGRea/view?usp=sharing)
 
+**[▶ Watch the 5-Minute Project Demonstration](https://drive.google.com/file/d/1rdvXWmjJM2jFySxehav39RWqthPOGRea/view?usp=sharing)**
+
+*Click the image above to watch the demonstration video.*
 ## Overview
 
 Traditional infrastructure monitoring tools present equipment and alerts in disconnected tables. TwinOps connects operational health with physical equipment locations and infrastructure dependencies, helping operators identify faults, understand downstream impact and track recovery.
