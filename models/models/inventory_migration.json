@@ -1,0 +1,177 @@
+{
+  "target": "V5",
+  "note": "Data manifest only. Dry-run and validate before migration; preserve existing records and customized placements. New assets require defaults and dependency IDs resolved via existing services.",
+  "existingAssetMovesFromV1_V3": [
+    {
+      "code": "UPS-01",
+      "oldPosition": {
+        "x": 4.93,
+        "y": 0,
+        "z": -1.45
+      },
+      "newPosition": {
+        "x": 2.18,
+        "y": 2.9,
+        "z": -3.3
+      },
+      "slot": "C-UPS-01"
+    },
+    {
+      "code": "UPS-02",
+      "oldPosition": {
+        "x": 4.93,
+        "y": 0,
+        "z": 1.45
+      },
+      "newPosition": {
+        "x": 3.83,
+        "y": 2.9,
+        "z": -3.3
+      },
+      "slot": "C-UPS-02"
+    },
+    {
+      "code": "NET-01",
+      "oldPosition": {
+        "x": -1.25,
+        "y": 0,
+        "z": 3.18
+      },
+      "newPosition": {
+        "x": -3.8,
+        "y": 2.9,
+        "z": -3.3
+      },
+      "slot": "D-NET-01"
+    },
+    {
+      "code": "NET-02",
+      "oldPosition": {
+        "x": 1.25,
+        "y": 0,
+        "z": 3.18
+      },
+      "newPosition": {
+        "x": -2.15,
+        "y": 2.9,
+        "z": -3.3
+      },
+      "slot": "D-NET-02"
+    }
+  ],
+  "newAssets": [
+    {
+      "id": "RACK-09",
+      "code": "RACK-09",
+      "type": "SERVER",
+      "zone": "A",
+      "modelKey": "server",
+      "model": "server_rack.glb",
+      "slot": "A-RACK-09",
+      "position": {
+        "x": -2.36,
+        "y": 5.55,
+        "z": -5.92
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "dependencyCodes": [
+        "COOL-03",
+        "UPS-03",
+        "NET-03"
+      ]
+    },
+    {
+      "id": "RACK-10",
+      "code": "RACK-10",
+      "type": "SERVER",
+      "zone": "A",
+      "modelKey": "server",
+      "model": "server_rack.glb",
+      "slot": "A-RACK-10",
+      "position": {
+        "x": -0.7,
+        "y": 5.55,
+        "z": -5.92
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "dependencyCodes": [
+        "COOL-03",
+        "UPS-03",
+        "NET-03"
+      ]
+    },
+    {
+      "id": "COOL-03",
+      "code": "COOL-03",
+      "type": "COOLING",
+      "zone": "B",
+      "modelKey": "cooling",
+      "model": "cooling_unit.glb",
+      "slot": "B-COOL-03",
+      "position": {
+        "x": -4.65,
+        "y": 5.55,
+        "z": -5.92
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "dependencyCodes": [
+        "UPS-03"
+      ]
+    },
+    {
+      "id": "UPS-03",
+      "code": "UPS-03",
+      "type": "UPS",
+      "zone": "C",
+      "modelKey": "ups",
+      "model": "ups_unit.glb",
+      "slot": "C-UPS-03",
+      "position": {
+        "x": 3.73,
+        "y": 5.55,
+        "z": -5.92
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "dependencyCodes": []
+    },
+    {
+      "id": "NET-03",
+      "code": "NET-03",
+      "type": "NETWORK",
+      "zone": "D",
+      "modelKey": "network",
+      "model": "network_switch.glb",
+      "slot": "D-NET-03",
+      "position": {
+        "x": 1.3,
+        "y": 5.55,
+        "z": -5.92
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "dependencyCodes": [
+        "UPS-03",
+        "NET-01"
+      ]
+    }
+  ]
+}

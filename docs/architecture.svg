@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<rect width="1920" height="1080" fill="#F5F0E6"/>
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#68735B" fill-opacity="0.18"/></pattern>
+  <marker id="arr-charcoal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#262626"/></marker>
+  <marker id="arr-olive" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#68735B"/></marker>
+  <marker id="arr-vermilion" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#E54830"/></marker>
+  <marker id="arr-ash" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#8A8881"/></marker>
+</defs>
+<rect width="1920" height="1080" fill="url(#dots)"/>
+<text x="56" y="60" font-family="Segoe UI, system-ui, sans-serif" font-size="34" font-weight="700" fill="#262626">twinops.</text>
+<text x="210" y="53" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="400" fill="#343A37">System Architecture  |  MERN 3D Digital Twin (V5.1)</text>
+<rect x="1010" y="26" width="854" height="52" rx="6" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="2"/>
+<line x1="1030" y1="52" x2="1058" y2="52" stroke="#E54830" stroke-width="4"/>
+<text x="1066" y="57" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="700" fill="#262626">Sim / Socket.IO Event</text>
+<line x1="1245" y1="52" x2="1273" y2="52" stroke="#262626" stroke-width="4"/>
+<text x="1281" y="57" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="700" fill="#262626">REST API (Cookie+CSRF)</text>
+<line x1="1475" y1="52" x2="1503" y2="52" stroke="#68735B" stroke-width="4"/>
+<text x="1511" y="57" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="700" fill="#262626">MongoDB R/W &amp; Tx</text>
+<line x1="1685" y1="52" x2="1713" y2="52" stroke="#8A8881" stroke-width="4"/>
+<text x="1721" y="57" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="700" fill="#262626">3D GLB / Shared</text>
+<rect x="56" y="102" width="700" height="148" rx="8" fill="#DCE1D3" stroke="#68735B" stroke-width="2"/>
+<rect x="56" y="102" width="700" height="38" rx="6" fill="#68735B" stroke="#68735B" stroke-width="1"/>
+<text x="72" y="128" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="700" fill="#F5F0E6">3D ASSETS</text>
+<text x="533" y="126" font-family="Consolas, monospace" font-size="14" font-weight="400" fill="#DCE1D3">frontend/public/models/</text>
+<rect x="76" y="152" width="356" height="84" rx="6" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="2"/>
+<text x="90" y="181" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700" fill="#262626">Blender V5.1 GLB Models</text>
+<text x="90" y="207" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">facility.glb · facility_preview.glb</text>
+<text x="90" y="229" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">server_rack · cooling_unit · ups_unit · network</text>
+<rect x="444" y="152" width="294" height="84" rx="6" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="2"/>
+<text x="458" y="181" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700" fill="#262626">Layout Manifest &amp; Metadata</text>
+<text x="458" y="207" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">layout.json &amp; INTEGRATION.md</text>
+<text x="458" y="229" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">19 assets · 37 edges · 152 markers</text>
+<rect x="804" y="102" width="1060" height="148" rx="8" fill="#DCE1D3" stroke="#68735B" stroke-width="2"/>
+<rect x="804" y="102" width="1060" height="38" rx="6" fill="#68735B" stroke="#68735B" stroke-width="1"/>
+<text x="820" y="128" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="700" fill="#F5F0E6">SHARED WORKSPACE</text>
+<text x="1713" y="126" font-family="Consolas, monospace" font-size="14" font-weight="400" fill="#DCE1D3">@twinops/shared</text>
+<rect x="824" y="152" width="320" height="84" rx="6" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="2"/>
+<text x="838" y="181" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700" fill="#262626">Domain &amp; API Contracts</text>
+<text x="838" y="207" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">domain.ts · api.ts · socket.ts</text>
+<text x="838" y="229" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">DTOs, FaultTypes &amp; Event Payloads</text>
+<rect x="1160" y="152" width="336" height="84" rx="6" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="2"/>
+<text x="1174" y="181" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700" fill="#262626">Metrics &amp; Threshold Specs</text>
+<text x="1174" y="207" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">ASSET_METRIC_SPECS</text>
+<text x="1174" y="229" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">Warning / Critical &amp; Normal Ranges</text>
+<rect x="1512" y="152" width="332" height="84" rx="6" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="2"/>
+<text x="1526" y="181" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700" fill="#262626">Facility Layout Manifest</text>
+<text x="1526" y="207" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">FACILITY_SLOTS &amp; FACILITY_MODELS</text>
+<text x="1526" y="229" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">Authoritative Coords &amp; Model Keys</text>
+<rect x="56" y="286" width="540" height="620" rx="8" fill="#DCE1D3" stroke="#68735B" stroke-width="2"/>
+<rect x="56" y="286" width="540" height="38" rx="6" fill="#68735B" stroke="#68735B" stroke-width="1"/>
+<text x="72" y="312" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="700" fill="#F5F0E6">FRONTEND  (React 19 + TypeScript + Vite)</text>
+<text x="427" y="310" font-family="Consolas, monospace" font-size="14" font-weight="400" fill="#DCE1D3">@twinops/frontend</text>
+<rect x="76" y="340" width="500" height="134" rx="6" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="2"/>
+<text x="90" y="369" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700" fill="#262626">Application Routes &amp; Views</text>
+<text x="90" y="395" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">/ (Landing 5-Scene) · /login (Blueprint Auth)</text>
+<text x="90" y="417" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">/app/overview · /app/twin · /app/assets · /app/assets/:id</text>
+<text x="90" y="439" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">/app/incidents · /app/analytics · /app/simulation</text>
+<text x="90" y="461" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">AppShell (Viewport-Centered Nav + EngineeringBackground)</text>
+<rect x="76" y="494" width="500" height="174" rx="6" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="2"/>
+<rect x="76" y="498" width="6" height="166" rx="2" fill="#262626"/>
+<text x="94" y="523" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700" fill="#262626">Client State, REST &amp; Socket.IO Transport</text>
+<text x="94" y="549" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">TanStack Query Cache (authoritative REST snapshots)</text>
+<text x="94" y="571" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">AuthContext (HttpOnly JWT session + CSRF token)</text>
+<text x="94" y="593" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">SocketContext (real-time updates &amp; reconnect banner)</text>
+<text x="94" y="615" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">REST Client (api.ts) &amp; Socket.IO Client (socket.ts)</text>
+<rect x="76" y="688" width="500" height="196" rx="6" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="2"/>
+<rect x="76" y="692" width="6" height="188" rx="2" fill="#E54830"/>
+<text x="94" y="717" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700" fill="#262626">3D Visualization (Three.js + R3F + Drei)</text>
+<text x="94" y="743" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">FacilityScene (19-asset V5.1 Digital Twin + Inspector)</text>
+<text x="94" y="765" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">EquipmentInspectionScene (Equipment &amp; Live Facility)</text>
+<text x="94" y="787" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">LandingPreviewScene (Persistent Scroll Narrative)</text>
+<text x="94" y="809" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">useStatusBreathing (4.0s / 3.2s / 2.6s) + Category Accents</text>
+<text x="94" y="831" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">dependencyRoutes (37 named cable paths + BFS glow)</text>
+<rect x="676" y="286" width="690" height="620" rx="8" fill="#DCE1D3" stroke="#68735B" stroke-width="2"/>
+<rect x="676" y="286" width="690" height="38" rx="6" fill="#68735B" stroke="#68735B" stroke-width="1"/>
+<text x="692" y="312" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="700" fill="#F5F0E6">BACKEND  (Node.js + Express.js + TypeScript)</text>
+<text x="1206" y="310" font-family="Consolas, monospace" font-size="14" font-weight="400" fill="#DCE1D3">@twinops/backend</text>
+<rect x="696" y="340" width="650" height="108" rx="6" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="2"/>
+<text x="710" y="369" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700" fill="#262626">Auth, Security &amp; Validation Middleware</text>
+<text x="710" y="395" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">requireAuth (HttpOnly JWT) · requireCsrfAndOrigin · Rate Limiter</text>
+<text x="710" y="417" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">Zod Request Validation · Centralized errorHandler · Pino Logger</text>
+<rect x="696" y="464" width="320" height="108" rx="6" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="2"/>
+<text x="710" y="493" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700" fill="#262626">Controllers &amp; REST Routes</text>
+<text x="710" y="519" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">/auth · /assets · /incidents</text>
+<text x="710" y="541" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">/analytics · /simulation · /settings</text>
+<rect x="1032" y="464" width="314" height="108" rx="6" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="2"/>
+<text x="1046" y="493" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700" fill="#262626">Domain &amp; Audit Services</text>
+<text x="1046" y="519" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">auth.service · asset.service</text>
+<text x="1046" y="541" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">audit.service · seedService</text>
+<rect x="696" y="588" width="650" height="192" rx="6" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="2"/>
+<rect x="696" y="592" width="6" height="184" rx="2" fill="#E54830"/>
+<text x="714" y="617" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700" fill="#262626">Simulation &amp; Intelligence Pipeline</text>
+<text x="714" y="643" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">1. simulationScheduler (Gen IDs, Fault Overrides, Presets)</text>
+<text x="714" y="665" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">2. telemetryGenerator &amp; healthEvaluator (0-100 Score)</text>
+<text x="714" y="687" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">3. anomalyService (3 Warning / 2 Critical / 3 Recovery)</text>
+<text x="714" y="709" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">4. dependencyGraph (BFS Downstream Impact, Cycle Reject)</text>
+<text x="714" y="731" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">5. incident.service (Partial Unique Index &amp; Recovery Check)</text>
+<rect x="696" y="796" width="650" height="90" rx="6" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="2"/>
+<rect x="696" y="800" width="6" height="82" rx="2" fill="#E54830"/>
+<text x="714" y="825" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700" fill="#262626">Real-Time Socket.IO Server (socketGateway)</text>
+<text x="714" y="851" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">Authenticated Cookie Handshake · Post-Commit Event Broadcasts</text>
+<text x="714" y="873" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">telemetry:update · asset:updated · incident:created/updated · simulation:status</text>
+<rect x="1446" y="286" width="418" height="620" rx="8" fill="#DCE1D3" stroke="#68735B" stroke-width="2"/>
+<rect x="1446" y="286" width="418" height="38" rx="6" fill="#68735B" stroke="#68735B" stroke-width="1"/>
+<text x="1462" y="312" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="700" fill="#F5F0E6">DATABASE  (MongoDB Atlas)</text>
+<text x="1740" y="310" font-family="Consolas, monospace" font-size="14" font-weight="400" fill="#DCE1D3">Mongoose ODM</text>
+<rect x="1466" y="340" width="378" height="114" rx="6" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="2"/>
+<rect x="1466" y="344" width="6" height="106" rx="2" fill="#68735B"/>
+<text x="1484" y="369" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700" fill="#262626">ACID Transaction Boundary</text>
+<text x="1484" y="395" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">Single-node Replica Set / Atlas Cluster</text>
+<text x="1484" y="417" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">Atomic telemetry + asset + incident writes</text>
+<text x="1484" y="439" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">Emits Socket.IO only after commit</text>
+<rect x="1466" y="474" width="378" height="410" rx="6" fill="#E7DFD1" stroke="#CFC7B8" stroke-width="2"/>
+<text x="1480" y="503" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700" fill="#262626">Persisted Collections &amp; Indexes</text>
+<text x="1480" y="529" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">Users  (users) — Operator credentials</text>
+<text x="1480" y="551" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">Assets  (assets) — 19 slots, thresholds, deps</text>
+<text x="1480" y="573" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">Telemetry  (telemetry) — 7-day TTL series</text>
+<text x="1480" y="595" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">Incidents  (incidents) — Partial unique index</text>
+<text x="1480" y="617" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">  on (assetId, anomalyKey) where isOpen: true</text>
+<text x="1480" y="639" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">Settings  (settings) — Sampling interval</text>
+<text x="1480" y="661" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">AuditLogs  (auditlogs) — Action trail</text>
+<text x="1480" y="683" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37"> </text>
+<text x="1480" y="705" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">Simulated data tagged separately from physical</text>
+<text x="1480" y="727" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400" fill="#343A37">infrastructure; cycle-checked dependency edges.</text>
+<polyline points="42,178 42,786 76,786" fill="none" stroke="#8A8881" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arr-ash)"/>
+<polyline points="180,244 180,266 42,266" fill="none" stroke="#8A8881" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arr-ash)"/>
+<rect x="58" y="251" width="94" height="22" rx="4" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="1"/>
+<text x="65" y="268" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700" fill="#8A8881">GLB Models</text>
+<polyline points="980,244 980,266 520,266 520,286" fill="none" stroke="#8A8881" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arr-ash)"/>
+<rect x="599" y="251" width="142" height="22" rx="4" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="1"/>
+<text x="606" y="268" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700" fill="#8A8881">Types &amp; Manifest</text>
+<polyline points="1180,244 1180,286" fill="none" stroke="#8A8881" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arr-ash)"/>
+<rect x="1184" y="251" width="94" height="22" rx="4" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="1"/>
+<text x="1191" y="268" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700" fill="#8A8881">Thresholds</text>
+<polyline points="576,540 636,540 636,394 696,394" fill="none" stroke="#262626" stroke-width="3" marker-start="url(#arr-charcoal)" marker-end="url(#arr-charcoal)"/>
+<rect x="562" y="453" width="134" height="22" rx="4" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="1"/>
+<text x="569" y="470" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700" fill="#262626">REST (JWT+CSRF)</text>
+<polyline points="696,840 636,840 636,618 576,618" fill="none" stroke="#E54830" stroke-width="3" marker-end="url(#arr-vermilion)"/>
+<rect x="562" y="717" width="142" height="22" rx="4" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="1"/>
+<text x="569" y="734" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700" fill="#E54830">WebSocket Events</text>
+<polyline points="326,668 326,688" fill="none" stroke="#E54830" stroke-width="3" marker-end="url(#arr-vermilion)"/>
+<polyline points="1021,780 1021,796" fill="none" stroke="#E54830" stroke-width="3" marker-end="url(#arr-vermilion)"/>
+<polyline points="1346,518 1406,518 1406,397 1466,397" fill="none" stroke="#68735B" stroke-width="3" marker-start="url(#arr-olive)" marker-end="url(#arr-olive)"/>
+<rect x="1344" y="441" width="126" height="22" rx="4" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="1"/>
+<text x="1351" y="458" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700" fill="#68735B">CRUD / Queries</text>
+<polyline points="1346,684 1406,684 1406,560 1466,560" fill="none" stroke="#E54830" stroke-width="3" marker-start="url(#arr-vermilion)" marker-end="url(#arr-vermilion)"/>
+<rect x="1342" y="609" width="134" height="22" rx="4" fill="#FAF7F0" stroke="#CFC7B8" stroke-width="1"/>
+<text x="1349" y="626" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700" fill="#E54830">ACID Tx Persist</text>
+<rect x="56" y="938" width="1808" height="108" rx="8" fill="#262626" stroke="#343A37" stroke-width="2"/>
+<text x="80" y="969" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700" fill="#E54830">OPERATIONAL TELEMETRY &amp; INCIDENT FLOW</text>
+<text x="80" y="1005" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#F5F0E6">1. Simulation Engine</text>
+<text x="234" y="1005" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E54830">-&gt;</text>
+<text x="258" y="1005" font-family="Consolas, monospace" font-size="13" font-weight="400" fill="#F5F0E6">2. Synthetic Telemetry</text>
+<text x="426" y="1005" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E54830">-&gt;</text>
+<text x="450" y="1005" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#F5F0E6">3. Anomaly Detection</text>
+<text x="604" y="1005" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E54830">-&gt;</text>
+<text x="628" y="1005" font-family="Consolas, monospace" font-size="13" font-weight="400" fill="#F5F0E6">4. BFS Dependency Impact</text>
+<text x="810" y="1005" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E54830">-&gt;</text>
+<text x="834" y="1005" font-family="Consolas, monospace" font-size="13" font-weight="400" fill="#F5F0E6">5. Incident Management</text>
+<text x="1002" y="1005" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E54830">-&gt;</text>
+<text x="1026" y="1005" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#F5F0E6">6. MongoDB Transaction</text>
+<text x="1194" y="1005" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E54830">-&gt;</text>
+<text x="1218" y="1005" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#F5F0E6">7. Socket.IO Broadcast</text>
+<text x="1386" y="1005" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E54830">-&gt;</text>
+<text x="1410" y="1005" font-family="Consolas, monospace" font-size="13" font-weight="400" fill="#F5F0E6">8. React State</text>
+<text x="1522" y="1005" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E54830">-&gt;</text>
+<text x="1546" y="1005" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#F5F0E6">9. Live 3D Visualization</text>
+</svg>
