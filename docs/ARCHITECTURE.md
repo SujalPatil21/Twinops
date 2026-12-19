@@ -4,7 +4,7 @@
 
 *Editable sources: [architecture.mmd](./architecture.mmd) · Scalable vector: [architecture.svg](./architecture.svg)*
 
-This document records the implemented system architecture and core architectural decisions for TwinOps, incorporating the approved baseline from [Implementation.md](../Implementation.md) and the findings from **Code0 Checkpoint 1 (Architecture Review)**.
+This document records the implemented system architecture and core architectural decisions for TwinOps, incorporating the approved baseline from [Implementation.md](./development/Implementation.md) and the findings from **Code0 Checkpoint 1 (Architecture Review)**.
 
 ## 0. End-to-End Operational Data Flow
 

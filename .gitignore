@@ -18,3 +18,4 @@ __pycache__/
 data/db/
 twinops_mongo_data/
 .github/modernize/
+.vscode/
