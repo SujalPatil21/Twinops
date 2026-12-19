@@ -1,58 +1,50 @@
 flowchart LR
-  %% TwinOps System Architecture (V5.1)
-  %% Palette: Ivory #F5F0E6, Charcoal #262626, Muted Olive #68735B, Soft Sage #DCE1D3, Vermilion #E54830
-
-  subgraph ASSETS["3D ASSETS (frontend/public/models/)"]
-    direction TB
-    GLB["Blender V5.1 GLBs<br/>facility.glb, facility_preview.glb<br/>server_rack, cooling_unit, ups_unit, network_switch"]
-    MANIFEST_JSON["layout.json &amp; INTEGRATION.md<br/>19 Assets · 37 Edges · 152 Status Markers"]
+  subgraph Client["React browser application"]
+    Lab["SimulationLabPage / operator"]
+    Api["services/api.ts"]
+    Cache["TanStack Query / REST snapshots"]
+    Events["SocketProvider"]
+    Metrics["latestTelemetry / inspectors"]
+    Twin["DigitalTwinPage / FacilityScene"]
+    LabScene["EquipmentInspectionScene"]
+    Landing["LandingPreviewScene / illustrative"]
+    Lab --> Api
+    Api --> Cache
+    Cache --> Twin
+    Cache --> LabScene
+    Events -->|invalidate queries or set status| Cache
+    Events --> Metrics
   end
-
-  subgraph SHARED["SHARED WORKSPACE (@twinops/shared)"]
-    direction TB
-    SHARED_TYPES["Types &amp; Contracts<br/>domain.ts · api.ts · socket.ts"]
-    SHARED_SPECS["ASSET_METRIC_SPECS &amp; FACILITY_SLOTS<br/>Thresholds · Coordinates · Model Keys"]
+  subgraph Server["One Node.js process"]
+    Http["createApp / Express / auth / CSRF / Zod"]
+    Routes["Auth, assets, incidents, analytics and settings"]
+    Controls["createSimulationRouter"]
+    Job["SimulationScheduler / in-memory timer and faults"]
+    Eval["generateSimulatedMetrics / evaluateAssetHealth / advanceMetricStreak"]
+    Inc["computeDownstreamImpact / incident.service"]
+    Gateway["socketGateway / authenticated connections"]
+    Http --> Routes
+    Http --> Controls
+    Controls --> Job
+    Job -->|scheduled tick| Eval
+    Eval -->|sustained or recovered| Inc
+    Job -->|control status| Gateway
+    Routes -->|operator incident update| Gateway
   end
-
-  subgraph FRONTEND["FRONTEND (@twinops/frontend — React 19 + TypeScript + Vite)"]
-    direction TB
-    ROUTES["Routes &amp; Views<br/>/ (Landing) · /login · /app/overview · /app/twin<br/>/app/assets · /app/incidents · /app/analytics · /app/simulation"]
-    STATE["Client State &amp; Transport<br/>TanStack Query · AuthContext · SocketContext<br/>REST Client (api.ts) · Socket.IO Client (socket.ts)"]
-    R3F["3D Visualization (Three.js + R3F + Drei)<br/>FacilityScene · EquipmentInspectionScene · LandingPreviewScene<br/>useStatusBreathing · dependencyRoutes"]
-  end
-
-  subgraph BACKEND["BACKEND (@twinops/backend — Node.js + Express.js + TypeScript)"]
-    direction TB
-    MW["Middleware &amp; Validation<br/>requireAuth (HttpOnly JWT) · requireCsrfAndOrigin<br/>Rate Limiter · Zod Schemas · errorHandler"]
-    API["Routes &amp; Controllers<br/>/auth · /assets · /incidents<br/>/analytics · /simulation · /settings"]
-    SIM["Simulation &amp; Intelligence Pipeline<br/>1. simulationScheduler (Gen IDs, Presets, Faults)<br/>2. telemetryGenerator &amp; healthEvaluator<br/>3. anomalyService (3W / 2C / 3R Streaks)<br/>4. dependencyGraph (BFS Impact, Cycle Check)<br/>5. incident.service (Deduplication &amp; Recovery)"]
-    SERVICES["Domain &amp; Audit Services<br/>auth.service · asset.service · audit.service"]
-    SOCKET_SRV["Real-Time Socket.IO Server (socketGateway)<br/>Cookie Auth · Post-Commit Broadcasts"]
-  end
-
-  subgraph DB["DATABASE (MongoDB Atlas / Docker Replica Set)"]
-    direction TB
-    TX["ACID Transactions (Mongoose)"]
-    MODELS["Collections / Models<br/>Users · Assets · Telemetry (7d TTL)<br/>Incidents (Partial Unique Index) · Settings · AuditLogs"]
-  end
-
-  %% 3D Asset Loading & Shared Contracts
-  GLB -->|3D Asset Loading| R3F
-  MANIFEST_JSON -.->|Slot Mapping| SHARED_SPECS
-  SHARED -->|Types &amp; Manifest| FRONTEND
-  SHARED -->|Types &amp; Thresholds| BACKEND
-
-  %% REST & WebSocket Flows
-  STATE <-->|REST HTTPS + Cookie/CSRF| MW
-  MW --> API
-  API --> SERVICES
-  API --> SIM
-  SOCKET_SRV -->|WebSocket Events<br/>telemetry:update · asset:updated<br/>incident:created/updated · simulation:status| STATE
-
-  %% Simulation -> DB -> Socket.IO Operational Flow
-  SIM -->|ACID Tx Write| TX
-  SERVICES -->|Read / Write| TX
-  TX <--> MODELS
-  SIM -.->|Post-Commit Emit| SOCKET_SRV
-  STATE -->|Live State Sync| R3F
-  ROUTES <--> STATE
+  DB[("MongoDB via Mongoose")]
+  Contracts["shared/src / DTOs, events, metrics, facility slots"]
+  Models["facility.glb and four equipment templates"]
+  Preview["facility_preview.glb"]
+  Api <-->|HTTP JSON and cookies| Http
+  Routes <--> DB
+  Job -->|read active assets| DB
+  Eval -->|asset and telemetry writes in tick transaction| DB
+  Inc -->|incident writes in same transaction| DB
+  Job -->|after tick commit and generation check| Gateway
+  Gateway -->|Socket.IO| Events
+  Contracts -.-> Api
+  Contracts -.-> Eval
+  Contracts -.-> Twin
+  Models --> Twin
+  Models --> LabScene
+  Preview --> Landing
