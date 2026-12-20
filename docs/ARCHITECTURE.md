@@ -2,7 +2,7 @@
 
 Operators can locate an abnormal reading in the facility, distinguish equipment with a measured fault from downstream equipment at risk, and leave an incident history. All operational measurements are synthetic. The public landing sequence is illustrative and does not control the scheduler.
 
-[Mermaid source](architecture.mmd) · [Review](code0/01_ARCHITECTURE_REVIEW.md) · [Original baseline](development/Implementation.md)
+[Mermaid source](architecture.mmd) · [Review](#activity-1) · [Original baseline](development/Implementation.md)
 
 ```mermaid
 flowchart LR
@@ -87,3 +87,79 @@ flowchart LR
 - `backend/src/config/env.ts` parses configuration once. The frontend reads Vite-prefixed public settings. Use explicit production settings and review credential fallbacks before public hosting.
 
 [Database](DATABASE_SCHEMA.md) · [API](API_REFERENCE.md) · [Simulation](SIMULATION_ENGINE.md) · [3D](3D_INTEGRATION.md)
+
+---
+
+<a id="activity-1"></a>
+
+# Activity 1 — Application architecture review
+
+TwinOps · Frigga Cloud Software Developer Intern Assessment · Working-tree review in this session.
+
+## 2. Actual task requested
+
+Trace the implemented MERN application and compare the existing architecture claims with source. Explain the design for an operator investigating a failure.
+
+## 3. Actual prompt used
+
+Verbatim excerpt from the single combined request. This activity was part of that request.
+
+> Analyze the complete project architecture.
+
+## 4. Files inspected
+
+Paths are relative to the repository root. `package.json`, `package-lock.json`, the three workspace manifests, `frontend/vite.config.ts`, `frontend/src/{main.tsx,App.tsx,app/AuthContext.tsx,app/SocketContext.tsx,services/api.ts,services/socket.ts}`, the simulation and digital-twin pages, `backend/src/{app.ts,server.ts,config/env.ts,jobs/simulationScheduler.ts,sockets/socketGateway.ts}`, `shared/src/types/socket.ts`, `docs/ARCHITECTURE.md` and `docs/architecture.mmd`.
+
+## 5. Relevant functions and modules
+
+`createApp` mounts six domain routers. `bootstrap` owns network startup. `SimulationScheduler` coordinates the job. `initSocketGateway` broadcasts. `SocketProvider` and `DigitalTwinPage` bridge React state and the facility scene.
+
+## 6. Implemented behavior
+
+Three npm workspaces share TypeScript contracts. A simulation command changes an in-memory override. Subsequent ticks produce persistent readings and incidents, then broadcast events. The client displays telemetry and refetches asset status so an operator can see both physical location and downstream impact. [Detailed trace and diagram](ARCHITECTURE.md).
+
+## 7. Code0 findings
+
+The app factory and pure metric evaluators support focused testing. REST plus socket invalidation avoids rebuilding an entire database replica in the browser. Analytics and settings handlers perform database work inline. The scheduler also owns persistence orchestration and event buffering.
+
+## 8. Code0 recommendations
+
+Keep the modular monolith and a single scheduler. Extract a repeatable per-tick calculation and isolate the transaction result. Move complex queries behind small services when tests require it.
+
+## 9. Issues and severity
+
+- **High** — A reconnect can leave older inspector values in front of newer REST data. The previous documentation promised revision ordering.
+- **Important** — Each asset update invalidates a broad query family, potentially restarting requests many times per tick.
+- **Important** — Multiple processes would each own independent control state.
+
+## 10. Suggested improvements and applied changes
+
+**Pending engineering changes** — Compare recorded times before preferring streamed metrics, clear or reconcile on connect, group invalidations per tick and enforce one scheduler owner.
+
+**Applied in this activity** — Created this report and updated [architecture](ARCHITECTURE.md) and [Mermaid](architecture.mmd). Application source, tests and configuration remain unchanged.
+
+## 11. Source evidence
+
+`frontend/src/app/SocketContext.tsx:43` invalidates snapshots. At line 78 it replaces telemetry without comparing timestamps. `frontend/src/features/digital-twin/DigitalTwinPage.tsx:176` prioritizes that value. `backend/src/jobs/simulationScheduler.ts:511` controls publication.
+
+## 12. Expected outcome
+
+After reconciliation, the mesh, inspector and REST response should agree following a disconnect and restore.
+
+## 13. Verification commands and manual checks
+
+Run `npm run typecheck`. In two browser tabs, disconnect one before a fault, restore in the other and reconnect while the simulation is stopped. Compare status, value and timestamp.
+
+## 14. Actual verification results
+
+The baseline root typecheck passed. Traced handlers from route to scene and compared the Mermaid labels with source. No live browser or diagram rendering result is claimed.
+
+## 15. Known limitations
+
+The source trace establishes control flow. It cannot establish latency, deployment topology or visuals.
+
+### Developer verification pending
+
+Repeat the reconnect check and explain why the public preview is isolated. No independent verification by Sujal is claimed.
+
+[Session evidence](CODE0_USAGE.md) · [Verification log](TESTING.md)
